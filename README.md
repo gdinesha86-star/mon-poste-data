@@ -74,6 +74,4 @@ Le même résultat est obtenu en Python, dans le notebook, en SQL et dans Power 
 
 ## J'ai appris à utiliser les logiciels suivants : cmd, Python, Git Bash, Visual Studio, Power BI et MySQL. En ce qui concerne les difficultés rencontrées, j'ai bien sûr eu du mal à comprendre les liens logiques entre les logiciels et les outils de Power BI. Grâce au guide, j'arrive à m'en servir, mais je dois encore m'y habituer. En ce qui concerne mon bilan personnel, j'ai besoin de beaucoup m'entraîner avec ces logiciels.
 
-- ...
-- ...
-
+Merci! Thank you! Danke! Nandri!
